@@ -23,8 +23,3 @@ terraform apply
 GuardDuty detects suspicious IAM activity → EventBridge routes the finding → Lambda disables the compromised access key → SNS emails the security team.
 ```
 
-Save, then:
-```
-git add README.md
-git commit -m "Add README"
-git push
